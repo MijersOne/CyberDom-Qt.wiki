@@ -1,0 +1,1 @@
+This manual assumes you are familiar with CyberDom. If you are not familiar with CyberDom, then you should check out the User Guide. That is a short wiki, explaining the concept of CyberDom, providing an introductory guide to the program.
